@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ozan Korkmaz - CV</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style type="text/tailwindcss">
+        @layer components {
+            .cv-box-bg-white {
+                /* ata kutucuklar için */
+                @apply border-2 border-gray-300 rounded-lg shadow-md bg-white;
+            }
+
+            .cv-box-bg-gray-500 {
+                /* iç kutucuklar için */
+                @apply border-2 border-gray-300 rounded-lg shadow-md bg-gray-500;
+            }
+
+            .cv-box-yazilim-beceri {
+                /* yetenek kısmındaki borderlar için */
+                @apply border-2 border-gray-300 rounded-full shadow-md p-2 text-sm;
+            }
+
+            
+        }
+    </style>
+    
+</head>
+<body class="bg-gray-600">
+
+    <div class = "flex gap-x-8 items-start">
+        <!-- sayfanın sol kısmı 
+         kişisel bilgiler-->
+        <div class="cv-box-bg-white p-4 w-1/3 space-y-2">  
+            <div class="flex justify-center">         
+            <img 
+                 src="resimler/vesikalık.JPG" 
+                 alt="Ozan Korkmaz'ın vesikalık resmi" 
+                 class="w-2/3">
+            </div> 
+            <p class="text-center font-bold">Ozan Korkmaz</p>
+            <div class="cv-box-bg-gray-500 text-white">
+
+                <!-- E POSTA ADRESİ -->
+                <div class="flex gap-2">                    
+                    <span>
+                        <img 
+                            src="resimler/Gmail-Log-50px.png" 
+                            alt="gmail icon"
+                            class="w-6 h-6"
+                        >
+                    </span>
+                    <span>
+                        <a 
+                            href="mailto:ozankorkmaz482@gmail.com" 
+                            class="hover:underline text-white" 
+                            title="Tıklama ile açılmazsa adresi kopyalayın">
+                            ozankorkmaz482@gmail.com
+                        </a>
+                    </span>
+                </div>
+
+                <!-- TELEFON NUMARASI -->
+                <div class="flex gap-2">
+                    <a href="tel:+905050828381" class="flex items-center text-white">
+                        <span>
+                            <img 
+                                src="resimler/Phone-50px.png" 
+                                alt="telefon icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+
+                        <span class="text-white hover:opacity-75">+90 505 082 83 81</span>
+                    </a>
+                </div>
+
+                <!-- KONUM BİLGİSİ -->
+                <div class="flex gap-2">
+                    <span>
+                        <img 
+                            src="resimler/Location-50px.png" 
+                            alt="konum iconu"
+                            class="w-6 h-6"
+                        >
+                    </span>
+                    <span>Manisa/Turgutlu</span>
+                </div>
+
+                <!-- DOĞUM TARİHİ -->
+                <div class="flex gap-2">
+                    <span>
+                        <img 
+                            src="resimler/Age-50px.png" 
+                            alt="doğum tarihi icon"
+                            class="w-6 h-6"
+                        >
+                    </span>
+                    <span>09/12/2002</span>
+                </div>
+                
+            </div>
+
+            <!-- YABANCI DİL BİLGİSİ -->
+            <div class="cv-box-bg-gray-500 text-white">
+                <p class="text-xl text-center text-black"><b>Yabancı dil bilgisi</b></p>
+                <div>
+                    <div class="flex justify-between">
+                        <span>
+                            <img 
+                                src="resimler/Reading-50px.png" 
+                                alt="reading icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                        <span>
+                            <img 
+                                src="resimler/Speaking-50px.png" 
+                                alt="speaking icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                        <span>
+                            <img 
+                                src="resimler/writing-50px.png" 
+                                alt="writing iconu"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                    </div>
+
+                    <div class="flex justify-between">
+                        <span>B1</span>
+                        <span>B1</span>
+                        <span>B1</span>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- YAZILIM BECERİLERİ -->
+            <div class="cv-box-bg-gray-500 text-white">
+                <p class="text-xl text-center text-black"><b>Yazılım Becerileri</b></p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <div class="cv-box-yazilim-beceri">
+                        <p>HTML</p>
+                    </div>
+                    <div class="cv-box-yazilim-beceri">
+                        <p>CSS</p>
+                    </div>
+                    <div class="cv-box-yazilim-beceri">
+                        <p>C#</p>
+                    </div>
+                    <div class="cv-box-yazilim-beceri">
+                        <p>PYTHON</p>
+                    </div>
+                    <div class="cv-box-yazilim-beceri">
+                        <p>JAVA</p>
+                    </div>
+                    <div class="cv-box-yazilim-beceri">
+                        <p>SQL</p>
+                    </div>                    
+                    <div class="cv-box-yazilim-beceri">
+                        <p>.NET CORE</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HOBİLER -->
+            <div class="cv-box-bg-gray-500">
+                <p class="text-xl text-center"><b>Hobiler</b></p>
+
+                
+                <div class="flex flex-wrap gap-2">
+                    <div class="flex">
+                        <span>
+                            <img 
+                                src="resimler/dot-50px.png" 
+                                alt="dot icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                        <span class="text-white">Salsa</span>
+                    </div>
+                    <div class="flex">
+                        <span>
+                            <img 
+                                src="resimler/dot-50px.png" 
+                                alt="dot icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                        <span class="text-white">Bachata</span>
+                    </div>
+                    <div class="flex">
+                        <span>
+                            <img 
+                                src="resimler/dot-50px.png" 
+                                alt="dot icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                        <span class="text-white">Yüzme</span>
+                    </div>
+                    <div class="flex">
+                        <span>
+                            <img 
+                                src="resimler/dot-50px.png" 
+                                alt="dot icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                        <span class="text-white">Bilgisayar Oyunları</span>
+                    </div>
+                    <div class="flex">
+                        <span>
+                            <img 
+                                src="resimler/dot-50px.png" 
+                                alt="dot icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                        <span class="text-white">Fitness</span>
+                    </div>
+                    <div class="flex">
+                        <span>
+                            <img 
+                                src="resimler/dot-50px.png" 
+                                alt="dot icon"
+                                class="w-6 h-6"
+                            >
+                        </span>
+                        <span class="text-white">Yürüyüş</span>
+                    </div>
+                </div>
+
+            </div>            
+        </div>   
+
+        
+        <!-- sayfanın sağ kısmı -- 
+         eğitim bilgisi, 
+         geliştirilen projeler,
+         sertifikalar,
+         konuşmacı etkinlikleri
+         gönüllülük deneyimleri. -->
+        <div class="w-2/3 flex flex-col space-y-4">
+
+            <!-- EĞİTİM BİLGİSİ -->
+            <div class="cv-box-bg-white p-4">
+                    <p class="text-xl"><b>Eğitim Bilgisi</b></p>
+
+                    <div class="flex justify-between border-gray-300 rounded-lg shadow-md bg-gray-500">
+                        <div class="flex flex-col">
+                            <span> <b>Manisa Celal Bayar Üniversitesi</b> </span>
+                            <span class="text-sm text-white">Yazılım Mühendisliği</span>
+                        </div>                        
+
+                        <div class="flex flex-col text-right">
+                            <span><b>2023 - Devam</b></span>
+                            <span class="text-sm text-white"> 3.37 </span>
+                        </div>
+                    </div>
+                            
+            </div>
+
+            <!-- GELİŞTİRİLEN PROJELER -->
+            <div class="cv-box-bg-white p-4">
+                    <p class="text-xl"><b>Geliştirilen projeler</b></p>              
+                    <ul class="space-y-2">
+                        <!-- PROJE - E TİCARET SİTESİ -->
+                        <div class="cv-box-bg-gray-500">
+                            <li class="font-bold text-xl">e-ticaret sitesi</li>
+                            <li class="ml-2 text-white">staj başvusuru için hazırladığım bir full-stack e-ticaret sitesi</li>
+                            <li>
+                                <a 
+                                    href="https://github.com/ozan-korkmaz/ecommerce" 
+                                    target="_blank"
+                                    class="ml-2"    
+                                >
+                                    Proje Github Linki
+                                </a>
+                            </li>
+                        </div>
+                            
+                            <!-- PROJE - TINY HOUSE MANAGEMENT -->
+                        <div class="cv-box-bg-gray-500">
+                            <li class="font-bold text-xl">Tiny House Management </li>
+                            <li class="ml-2 text-white">Dönem projeleri kapsamında ekipteki görevim gereği ERD (varlık ilişki diyagramı) diyagramlarını oluşturdum</li>
+                            <li>
+                                <a 
+                                    href="https://github.com/busratekdemir/Tiny-House-Management"
+                                    target="_blank"
+                                    class="ml-2"
+                                >
+                                    Proje Github Linki
+                                </a>
+                            </li>
+                        </div>
+
+                            <!-- PROJE - KELİME EZBERLEME UYGULAMASI -->
+                        <div class="cv-box-bg-gray-500">
+                                <li class="font-bold text-xl">6 Sefer Tekrar Prensipli Kelime Ezberleme Uygulaması</li>
+                                <li class="ml-2 text-white">Dönem projeleri kapsamında ekipteki görevim gereği sınıf diyagramlarını (class diagrams) oluşturmaktı</li>
+                                <li>
+                                    <a 
+                                        href="https://github.com/byigitakbulut/kelimeEzberleme"
+                                        target="_blank"
+                                        class="ml-2"
+                                    >
+                                        Github Proje Linki
+                                    </a>
+                                </li>
+                        </div>
+
+                            <!-- PROJE - GAME OF THRONES -->
+                        <div class="cv-box-bg-gray-500">
+                            <li class="font-bold text-xl">Game of Thrones</li>
+                            <li class="ml-2 text-white">Dönem projeleri kapsamında ekipteki görevim gereği uygulamayı tamamiyle kendim yaptım. İçerisinde Linked-list, kuyruk, yığın gibi veri yapıları kullandım.</li>
+                            <li>
+                                <a 
+                                    href="https://github.com/ozan-korkmaz/Game-of-Thrones-v2"
+                                    target="_blank"
+                                    class="ml-2"
+                                >
+                                    Projenin Github Linki
+                                </a>
+                            </li>
+                        </div>
+
+                            <!-- PROJE - YENİLENEBİLİR ENERJİ KDS -->
+                        <div class="cv-box-bg-gray-500">
+                            <li class="font-bold text-xl">Yenilenebilir Enerji Karar Destek Sistemleri</li>
+                            <li class="ml-2 text-white">Tübitak projesi olarak yazdığım ve aynı zamanda hackathon'a da katıldığım bir proje. Ekipte görevim gereği 4 model eğittim.</li>
+                            <li>
+                                <a 
+                                    href="https://github.com/mehmetbozkurt0/SolarEMS"
+                                    target="_blank"
+                                    class="ml-2"
+                                >
+                                    Projenin Github Linki
+                                </a>
+                            </li>
+                        </div>
+
+                            <!-- PROJE - EMLAK UYGULAMASI -->
+                        <div class="cv-box-bg-gray-500">
+                            <li class="font-bold text-xl">Emlak Uygulaması</li>
+                            <li class="ml-2 text-white">Dönem projesi kapsamında görevim gereği Buca'daki satılık dairelerin tahmin modelini eğittim ve servisledim.</li>
+                            <li>
+                                <a 
+                                    href="https://github.com/ozan-korkmaz/buca_real_estate_prediction"
+                                    target="_blank"
+                                    class="ml-2"
+                                >
+                                    Projenin Github Linki
+                                </a>
+                            </li>
+                        </div>
+
+                    </ul>      
+            </div>
+
+            <!-- SERTİFİKALAR -->
+            <div class="cv-box-bg-white p-4 space-y-2">
+                    <p class="text-xl"><b>Sertifikalar</b></p> 
+                    <!-- Savunma Sanayii Akademi -->
+                    <div class="flex justify-between cv-box-bg-gray-500">
+                        <div class="flex flex-col">
+                            <span> <b>Savunma Sanayii Akademi</b> </span>
+                            <span class="text-sm text-white">Savunma Sanayii - 101</span>
+                        </div>                        
+
+                        <div class="flex flex-col text-right">
+                            <span><b>Mart 2024 - Haziran 2024</b></span>
+                            <span class="text-sm text-white"> Harf Notu: <b>BA</b> </span>
+                        </div>
+                    </div>
+                    <!-- BTK akademi -->
+                    <div class="flex justify-between cv-box-bg-gray-500">
+                        <div class="flex flex-col">
+                            <span> <b>BTK Akademi</b> </span>
+                            <span class="text-sm text-white">C# ile Görsel Programlama: Sıfırdan Projeye</span>
+                        </div>                        
+
+                        <div class="flex flex-col text-right">
+                            <span><b>Aralık 2024 - Ocak 2024</b></span>
+                            <span class="text-sm text-white">Yüz Yüze Eğitim</span>
+                        </div>
+                    </div>
+            </div>
+
+            <!-- KONUŞMACI KATILIMLARI -->
+            <div class="cv-box-bg-white p-4">
+                    <p class="text-xl"><b>Konuşmacı Olarak Katıldığım Etkinlikler</b></p>
+                    <!-- Prompt Mühendisliği -->
+                    <div class="flex justify-between cv-box-bg-gray-500">
+                        <div class="flex flex-col">
+                            <span> <b>GDG on Campus MCBU</b> </span>
+                            <span class="text-sm text-white">Yapay Zeka ve Prompt Mühendisliği</span>
+                        </div>                        
+
+                        <div class="flex flex-col text-right">
+                            <span><b>Kasım 2024</b></span>
+                            <span class="text-sm text-white">Konuşmacı</span>
+                        </div>
+                    </div>      
+            </div>
+
+            <!-- GÖNÜLLÜLÜK DENEYİMLERİ -->
+            <div class="cv-box-bg-white p-4 space-y-2">
+                    <p class="text-xl"><b>Gönüllülük Deneyimleri</b></p>    
+                      <!-- Başkan Yardımcılığı -->
+                    <div class="flex justify-between cv-box-bg-gray-500">
+                        <div class="flex flex-col">
+                            <span> <b>GDG on Campus MCBU</b> </span>
+                            <span class="text-sm text-white">Burada toplamda 27 tane etkinlik düzenledik. Liderlik, takım yönetimi, iletişim, kriz yönetimi gibi soft skill yeteneklerimi geliştirdim.</span>
+                        </div>                        
+
+                        <div class="flex flex-col text-right">
+                            <span><b>Eylül 2024 - Eylül 2025</b></span>
+                            <span class="text-sm text-white">Başkan Yardımcılığı</span>
+                        </div>
+                    </div>               
+                    <!-- Andasis Asistanlığı -->
+                    <div class="flex justify-between cv-box-bg-gray-500">
+                        <div class="flex flex-col">
+                            <span> <b>CBU Andasis Laboratuvarı</b> </span>
+                            <span class="text-sm text-white">Burada switchlerin ve bilgisayarların kendi aralarındaki iletişim protokollerini öğrendim ve öğrencilere destek oldum.</span>
+                        </div>                        
+
+                        <div class="flex flex-col text-right">
+                            <span><b>Eylül 2024 - Eylül 2025</b></span>
+                            <span class="text-sm text-white">Laboratuvar Asistanlığı</span>
+                        </div>
+                    </div> 
+                    <!-- T3 Vakfı Gönüllülük -->
+                    <div class="flex justify-between cv-box-bg-gray-500">
+                        <div class="flex flex-col">
+                            <span> <b>T3 Vakfı</b> </span>
+                            <span class="text-sm text-white">Burada yeri geldi 40 kişilik ekiplerle yeri geldi bireysel olarak birçok görev üstlendim.</span>
+                        </div>                        
+
+                        <div class="flex flex-col text-right">
+                            <span><b>Şubat 2024 - Devam</b></span>
+                            <span class="text-sm text-white">Gönüllü</span>
+                        </div>
+                    </div> 
+            </div>           
+        </div>
+    </div>
+    <!-- SOSYAL MEDYA HESAPLARI -->
+    <footer class="cv-box-bg-gray-500 p-4 flex flex-col items-center">
+                <p>Sosyal Medya Hesapları</p>
+
+                <div class="flex gap-2">
+                    <!-- linkedin link -->
+                    <span>
+                        <a href="https://www.linkedin.com/in/ozan-korkmaz-swe" target="_blank">
+                            <img 
+                                src="resimler/LinkedIn-50px.png" 
+                                alt="linkedin iconu"
+                            >
+                        </a>
+                    </span>
+                    <!-- Github link -->
+                    <span>
+                        <a href="https://github.com/ozan-korkmaz" target="_blank">
+                            <img 
+                                src="resimler/GitHub-50px.png" 
+                                alt="github iconu"
+                            >
+                        </a>
+                    </span>
+                    <!-- instagram link -->
+                    <span>
+                        <a href="https://www.instagram.com/callmeozi9/#" target="_blank">
+                            <img 
+                                src="resimler/Instagram-50px.png" 
+                                alt="instagram iconu"
+                            >
+                        </a> 
+                    </span>
+                                         
+                </div>                     
+    </footer>
+</body>
+</html>
